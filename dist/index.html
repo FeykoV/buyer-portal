@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Заявка №853933 | Кабинет покупателя</title>
+<link rel="stylesheet" href="style.css">
+<header><div class="wrap bar">
+<strong><svg width="35" height="36" viewBox="0 0 36 36" aria-hidden="true"><path fill="#165ce5" d="M1 10 18 1l17 9-17 9zM1 14l15 8v14L1 27z"/><path fill="#66a5ff" d="M35 14v13l-15 9V22z"/></svg>Контур снабжения</strong>
+<span>Кабинет покупателя</span>
+</div></header>
+<div class="demo-strip"><div class="wrap demo-panel" role="group" aria-label="Управление демо">
+<label>Демо <select id="demo" aria-label="Этап заявки в демо"><option>Заявка получена</option><option selected>Подбор товаров</option><option>Подбор завершён</option></select></label>
+<button id="event" hidden></button><button id="restart">Начать заново</button>
+</div></div>
+<main class="wrap">
+<h1 id="title">Заявка</h1>
+<details><summary id="company">Реквизиты</summary><div id="payer"></div></details>
+<div id="overview" aria-live="polite"></div>
+<div id="strategies"></div><section><div class="bar heading"><h2>Состав заявки</h2><div id="filters"></div></div>
+<table><thead><tr><th>№</th><th>Ваша заявка</th><th>Предложенный товар</th><th>Кол-во</th><th>Цена</th><th>Сумма</th><th>Отгрузка</th></tr></thead><tbody></tbody></table>
+<div id="bottom"></div></section><dialog aria-labelledby="modalTitle"></dialog>
+</main>
+<script src="offers.js"></script><script src="pdf.js"></script><script src="followup.js"></script><script src="app.js"></script>
+</html>
